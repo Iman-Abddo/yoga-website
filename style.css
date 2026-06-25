@@ -65,7 +65,7 @@ header{
 }
 .btn-primary, .btn-secondary{
     display: inline-block;
-    background-color: #e54308;
+    background-color: #5f6ad4;
     padding: 20px;
     margin: 5px;
     border-radius: 10px;
@@ -100,7 +100,7 @@ header{
 .btn{
     padding: 0.9375rem 3.75rem;
     font-size: 1.25rem;
-    background-color: #5f6ad4;
+    background-color: #f57003;
     color: white;
     border: none;
     border-radius: 0.625rem;
